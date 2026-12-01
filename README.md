@@ -91,9 +91,9 @@ Every push to `main` runs the `Deploy to GitHub Pages` workflow (`.github/workfl
 
 ---
 
-## Version 2.0.0
+## Version 3.0.0
 
-Major release with a redesigned landing page, a new IoT Devices section and a modular scripts structure.
+The version of the final delivery of QualiTrack. The site is the same as in 2.0.0, the major release with a redesigned landing page, a new IoT Devices section and a modular scripts structure:
 
 - IoT Devices section with the Environment Monitor, the Container Monitor and their LED status indicators.
 - Product and About Us videos.
